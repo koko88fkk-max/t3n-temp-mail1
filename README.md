@@ -1,0 +1,105 @@
+# T3N Mail - بريد مؤقت احترافي
+
+![T3N Mail](https://img.shields.io/badge/T3N-Mail-ff6b9d?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![GitHub Pages](https://img.shields.io/badge/GitHub-Pages-blue?style=for-the-badge)
+
+## 🚀 نبذة عن المشروع
+
+**T3N Mail** هو موقع بريد إلكتروني مؤقت (Disposable Email) احترافي يوفر للمستخدمين إمكانية الحصول على بريد إلكتروني مهمل فوري لحماية خصوصيتهم عند التسجيل في المواقع والخدمات المختلفة.
+
+## ✨ المميزات
+
+- ⚡ **سرعة فائقة** - استلام الرسائل في أقل من ثانية
+- 🛡️ **حماية الخصوصية** - لا نحتفظ بأي بيانات شخصية
+- 🌐 **يعمل في كل مكان** - متوافق مع جميع المواقع والخدمات
+- ♾️ **بلا حدود** - إنشاء عدد غير محدود من البريد المؤقت
+- 📱 **متوافق مع الجوال** - تصميم متجاوب لجميع الأجهزة
+- 🚫 **بدون تسجيل** - لا حاجة لإنشاء حساب
+
+## 🛠️ التقنيات المستخدمة
+
+- **HTML5** - هيكل الصفحة
+- **CSS3** - التصميم والأنيميشن
+- **JavaScript** - التفاعلية والوظائف
+- **1secmail API** - خدمة البريد المؤقت
+- **Particles.js** - الخلفية المتحركة
+
+## 📁 هيكل المشروع
+
+```
+t3n-temp-mail/
+├── index.html          # الصفحة الرئيسية
+├── css/
+│   └── style.css       # ملف التنسيق
+├── js/
+│   ├── api.js          # API البريد المؤقت
+│   └── main.js         # الوظائف الرئيسية
+├── assets/             # الصور والأيقونات
+│   ├── favicon.png
+│   └── og-image.png
+└── README.md           # توثيق المشروع
+```
+
+## 🚀 طريقة النشر على GitHub Pages
+
+### الخطوة 1: إنشاء Repository جديد
+1. اذهب إلى [github.com/new](https://github.com/new)
+2. اختر اسم للمشروع مثل `t3n-mail`
+3. اجعل المشروع **Public**
+4. اضغط **Create repository**
+
+### الخطوة 2: رفع الملفات
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/t3n-mail.git
+git push -u origin main
+```
+
+### الخطوة 3: تفعيل GitHub Pages
+1. اذهب إلى **Settings** في المشروع
+2. اضغط على **Pages** من القائمة الجانبية
+3. في **Source** اختر **main branch**
+4. اضغط **Save**
+
+🎉 سيكون موقعك متاح على: `https://USERNAME.github.io/t3n-mail/`
+
+## ⚙️ التخصيص
+
+### تغيير الألوان
+افتح ملف `css/style.css` وعدّل قيم المتغيرات:
+
+```css
+:root {
+    --primary: #ff6b9d;        /* اللون الرئيسي */
+    --primary-dark: #e85a8a;   /* اللون الداكن */
+    --bg-primary: #0a0a0f;     /* لون الخلفية */
+}
+```
+
+### تغيير مدة البريد
+افتح ملف `js/main.js` وعدّل القيمة:
+
+```javascript
+let timeRemaining = 600; // بالثواني (600 = 10 دقائق)
+```
+
+## 📝 الترخيص
+
+هذا المشروع مفتوح المصدر تحت رخصة MIT.
+
+## 🤝 المساهمة
+
+نرحب بأي مساهمات لتحسين المشروع!
+
+## 📞 التواصل
+
+- **Discord**: [T3N Server](https://discord.gg/T3N)
+- **Store**: [T3N Store](https://salla.sa/t3nn)
+
+---
+
+صُنع بـ ❤️ من فريق T3N
